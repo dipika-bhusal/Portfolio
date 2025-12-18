@@ -1,0 +1,281 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  color:#1a237e ;
+}
+
+body {
+  font-family: 'Fira Sans', sans-serif;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+  width: 100wh;
+}
+.sidebar {
+  width: 200px;
+  background-color: #e8eaf6;
+  height: 100vh;
+  
+  
+}
+
+.sidebar nav {
+  padding: 40px;
+}
+
+.sidebar nav ul {
+  list-style: none;
+}
+
+.sidebar nav li {
+  font-size: 30px;
+  padding: 15px 0;
+  
+}
+
+
+.main {
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 40px;       
+  min-height: 100vh
+
+}
+
+
+  
+.infocontainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 78vh;
+  background-color: white;
+  margin: 40px;
+  padding: 10px;
+}
+
+.info {
+  max-width: 50%;
+  font-size: 20px;
+}
+
+ 
+
+ .dippic img {
+  max-width: 300px;
+  border-radius: 50%; 
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+}
+
+.dipinfo{
+  display:flex;
+  align-items: center;
+  flex-direction: column;
+
+}
+.hello{
+  padding-top: 30px;
+  font-size: 25px;
+  font-weight:bold;
+  margin-bottom: px;
+  color: #1a237e;
+}
+.name{
+ font-size: 23px;
+
+font-weight:bold;
+color: #1a237e;
+
+}
+.about{
+  font-size: 20px;
+  margin-bottom: 20px;
+  color:#4a148c
+}
+.buttons button{
+  margin-right: 10px;
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #0d47a1;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+
+}
+.buttons button:nth-child(2) {
+  display: none;
+}
+
+.buttons{
+  display: flex;
+  flex-direction: row;
+}
+.moreabout {
+  background-color: #f0f8ff; 
+  padding: 40px;
+  margin: 40px auto;
+  border-radius: 15px;
+  max-width: 900px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+  font-size: 14px;
+  line-height: 1.8;
+  color: #333;
+  text-align: justify;
+  font-family: 'Poppins', sans-serif;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.moreabout:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+ contact-section {
+  max-width: 600px;
+  width: 100%;
+  background: #fafafa;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgb(0 0 0 / 0.1);
+}
+
+.contact-section h1 {
+  margin-bottom: 30px;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #2c3e50;
+  text-align: center;
+}
+
+/* Form styles */
+.contact-form .mb-3 {
+  margin-bottom: 17px;
+}
+
+.contact-form label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #34495e;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form input[type="tel"] {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1.8px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.contact-form input[type="text"]:focus,
+.contact-form input[type="email"]:focus,
+.contact-form input[type="tel"]:focus {
+  border-color: #3498db;
+  outline: none;
+}
+
+/* Checkbox */
+.form-check {
+  display: flex;
+  align-items: center;
+}
+
+.form-check-input {
+  margin-right: 12px;
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+.form-check-label {
+  font-weight: 500;
+  color: #34495e;
+  user-select: none;
+}
+
+/* Helper text */
+.form-text {
+  font-size: 0.85rem;
+  color: #7f8c8d;
+  margin-top: 6px;
+}
+
+/* Submit Button */
+.btn-primary {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 14px 25px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%;
+  transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: #2980b9;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    position: relative;
+    width: 100%;
+    height: auto;
+  }
+
+  .main {
+    margin-left: 0;
+    padding: 30px 20px;
+  }
+
+   .contact-section {
+    padding: 30px 20px;
+
+  } 
+}
+.projects-container {
+  max-width: 900px;
+  margin: 20px auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+  gap: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.project-card {
+  background: #f0f8ff;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,123,255,0.3);
+}
+
+.project-card h3 {
+  color: #0056b3;
+}
+
+.project-card p {
+  color: #333;
+}
